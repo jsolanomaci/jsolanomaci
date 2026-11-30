@@ -15,7 +15,7 @@
 -  Previous international experience in **IT Infrastructure & Support** at **Truck & Wheel France** (Survilliers, France).
 -  Focused on **Windows/Linux server administration, Cisco networking, virtualization, and infrastructure automation**.
 -  Looking for **FCT Internship opportunities (Jan – Apr 2027)** in demanding IT infrastructure/systems teams with long-term projection.
--  **Languages:** Spanish (Native) • Basque (B2) • English (Preparing Oxford C1) • French (Working proficiency).
+-  **Languages:** Spanish (Native) • Basque (B2) • English (Preparing Oxford C1)
 
 ---
 
